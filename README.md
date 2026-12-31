@@ -1,9 +1,9 @@
 # Hi, I'm Partho 👋
-**Junior Cloud & DevOps Engineer · Codynix IT Lab, Sylhet, Bangladesh**
+** software Engineer  · Codynix IT Lab, Sylhet, Bangladesh**
 
 ---
 
-I build and automate cloud infrastructure, ship CI/CD pipelines, and train ML models. Currently working with AWS, Docker, and Terraform at Codynix — while applying to MSc programmes in AI & Data Science across Europe.
+
 
 ## 🛠 Tech stack
 
