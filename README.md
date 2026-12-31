@@ -24,6 +24,6 @@
 
 ## 📌 Currently
 
-- ☁️ AWS cloud infra & IaC with Terraform at Codynix IT Lab
+- ☁️  software Engineer  at Codynix IT Lab
 
  📍 Sylhet, Bangladesh
